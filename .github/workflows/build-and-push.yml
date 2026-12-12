@@ -24,7 +24,7 @@ jobs:
   # SUSE/salt-netapi-client) keep working. Only release tags publish, to GHCR
   # and Docker Hub; pull requests build without pushing.
   master:
-    uses: mbologna/.github/.github/workflows/docker-ci.yml@dd489ac73de33665b5e9ba56e8310705099e5e5c # main
+    uses: mbologna/.github/.github/workflows/docker-ci.yml@b17b59b250b5b13f6a681bb0b3ced319db43d201 # main
     permissions:
       contents: write
       packages: write
@@ -49,7 +49,7 @@ jobs:
     secrets: inherit
 
   minion:
-    uses: mbologna/.github/.github/workflows/docker-ci.yml@dd489ac73de33665b5e9ba56e8310705099e5e5c # main
+    uses: mbologna/.github/.github/workflows/docker-ci.yml@b17b59b250b5b13f6a681bb0b3ced319db43d201 # main
     permissions:
       contents: write
       packages: write
@@ -100,7 +100,7 @@ jobs:
     permissions:
       contents: write
       actions: write
-    uses: mbologna/.github/.github/workflows/auto-release.yml@dd489ac73de33665b5e9ba56e8310705099e5e5c # main
+    uses: mbologna/.github/.github/workflows/auto-release.yml@b17b59b250b5b13f6a681bb0b3ced319db43d201 # main
     with:
       strategy: conventional
       image: docker.io/mbologna/saltstack-master
