@@ -1,6 +1,6 @@
 # SaltStack master + salt-api (netapi / cherrypy) on a pinned openSUSE Leap base.
 # Renovate keeps the base image digest and packages up to date.
-FROM opensuse/leap:16.1@sha256:66aa5b188e7a150a24b0e58dea7dc041359f15e1fca39830d0d9e6539128622b
+FROM opensuse/leap:16.1@sha256:90af7b645d646c8c48d562039294e7073ffee7597752b5d447505171d7d1a446
 
 LABEL maintainer="Michele Bologna <mb@michelebologna.net>" \
       org.opencontainers.image.title="saltstack-master" \
